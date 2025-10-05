@@ -20,7 +20,7 @@
   "dependencies": {
     "@rushstack/node-core-library": "workspace:*",
     "webpack": "~4.44.2",
-    "webpack-dev-server": "~3.11.0"
+    "webpack-dev-server": "~5.2.1"
   },
   "devDependencies": {
     "@rushstack/eslint-config": "workspace:*",
